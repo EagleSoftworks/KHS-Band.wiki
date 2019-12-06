@@ -7,3 +7,4 @@ For the Kennett High School Music Department website.
 * Adding A Page Link
 * Adding A Photo Album
 * Adding A Song
+* Adding A Syllabus
