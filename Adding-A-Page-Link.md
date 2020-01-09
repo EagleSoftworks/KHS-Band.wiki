@@ -6,7 +6,7 @@ Links to each page can be found in `index-buttons.html` and in `navigation.js`.
 
 ```html
 <div class="index">
-    <a href="#" onclick="loadPage('page.html')">
+    <a onclick="loadFile('page.html')">
         <h2>title</h2>
     </a>
 </div>
